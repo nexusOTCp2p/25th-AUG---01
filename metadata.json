@@ -1,0 +1,6 @@
+{
+  "name": "OTCEX — Institutional USDT to INR P2P & OTC Escrow Exchange",
+  "description": "India's premier institutional Tether USDT to INR peer-to-peer and OTC escrow protocol. Trade USDT directly with INR via UPI, IMPS, and RTGS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
